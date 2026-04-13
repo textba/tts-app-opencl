@@ -1,0 +1,22 @@
+{
+  "name": "OpenCL TTS - Text to Speech",
+  "short_name": "OpenCL TTS",
+  "description": "OpenCL-themed text to speech with AI, OCR, kernel browser, and video generation",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#e53e3e",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "/static/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/static/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
